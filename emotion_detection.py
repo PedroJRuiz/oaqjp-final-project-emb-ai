@@ -1,6 +1,5 @@
 import requests, json
 
-
 def emotion_detector(text_to_analyze):
     url = (
         "https://sn-watson-emotion.labs.skills.network/"
@@ -24,4 +23,3 @@ def emotion_detector(text_to_analyze):
         "sadness": emotions["sadness"],
         "dominant_emotion": dominant_emotion,
     }
-
